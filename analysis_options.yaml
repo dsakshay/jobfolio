@@ -1,0 +1,8 @@
+# Very Good Analysis — strict lint rules for production-quality Dart code.
+# https://pub.dev/packages/very_good_analysis
+include: package:very_good_analysis/analysis_options.yaml
+
+linter:
+  rules:
+    # Relax public_member_api_docs for now — we'll enforce it later
+    public_member_api_docs: false
